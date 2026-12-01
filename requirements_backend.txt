@@ -1,0 +1,19 @@
+# 后端依赖
+flask==3.0.0
+flask-cors==4.0.0
+pyjwt==2.8.0
+werkzeug==3.0.1
+
+# 深度学习
+torch==2.3.0
+torchvision==0.18.0
+
+# 数据处理
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+imageio==2.36.1
+
+# 其他
+tqdm==4.67.1
+albumentations==1.4.23
+scikit-learn==1.5.0
