@@ -1,6 +1,6 @@
 # 视网膜血管分割系统
 
-**Retinal Vessel Segmentation · 本科毕业设计**
+**Retinal Vessel Segmentation**
 
 把眼底彩照中的血管提取建模为像素级语义分割。项目用 PyTorch 训练和评估三种 U-Net 架构，再将验证阶段选出的模型权重接入 Flask API。用户在 Vue 页面中选择模型、上传一张或多张眼底图，即可查看原图与分割叠加图、比较结果并下载。
 
